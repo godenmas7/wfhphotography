@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WFH Photography — Dark Luxury Photography Portfolio. Jasa fotografi Wedding, Lamaran, Graduation, Portrait, Event, Lifestyle, dan Product di area Blora dan sekitarnya." />
+  <meta property="og:title" content="WFH Photography — Karena Momen Sekali Seumur Hidup, Percayakan pada Ahlinya." />
+  <meta property="og:description" content="Mengabadikan momen berharga, emosi tulus, dan kenangan abadi melalui fotografi. Tampil Berkelas, Tanpa Mati Gaya." />
+  <meta property="og:type" content="website" />
+  <title>WFH Photography — Every Frame Tells a Story.</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Serif) & Plus Jakarta Sans (Sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="WFH Photography Home">
+        <img src="assets/images/logo.png" alt="WFH Photography Logo" class="logo-img" />
+        <span class="brand-text" data-config="brandName">WFH PHOTOGRAPHY</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-brand hero-enter" style="--d:0.1s" data-config="brandName">WFH PHOTOGRAPHY</p>
+        <h1 class="hero-title hero-enter" style="--d:0.25s">Every Frame Tells a Story.</h1>
+        <p class="hero-subtitle hero-enter" style="--d:0.4s">
+          "Karena Momen Sekali Seumur Hidup, Percayakan pada Ahlinya."
+        </p>
+        <div class="hero-actions hero-enter" style="--d:0.55s">
+          <a href="#portfolio" class="btn btn-primary btn-shimmer">Explore Portfolio</a>
+          <a href="#pricing" class="btn btn-outline">Lihat Pricelist</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll ke bawah">
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-media reveal reveal-left">
+          <div class="image-frame">
+            <img src="assets/images/IMG_7769.jpg.jpg" alt="Behind the scenes WFH Photography" loading="lazy" />
+          </div>
+        </div>
+        <div class="about-content reveal reveal-right">
+          <span class="section-eyebrow">About The Photographer</span>
+          <h2 class="section-title">Artistic Storytelling Through Light & Shadow</h2>
+          <p class="section-text">
+            Selamat datang di <strong>WFH Photography</strong>. Tampil berkelas, tanpa mati gaya. Kami percaya bahwa setiap momen—baik itu senyum haru di hari lamaran & pernikahan, kebanggaan di hari wisuda, maupun potret personal—memiliki cerita unik yang layak diabadikan secara elegan dan abadi.
+          </p>
+          <p class="section-text">
+            Pendekatan kreatif kami memadukan komposisi sinematik, pencahayaan alami, dan arahan pose yang nyaman agar setiap klien tampil autentik dan percaya diri di depan lensa.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-label">Philosophy</span>
+              <span class="stat-value">Timeless & Editorial</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Service Area</span>
+              <span class="stat-value">Blora & Sekitarnya</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Selected Works</span>
+          <h2 class="section-title">Photography Portfolio</h2>
+          <p class="section-subtitle">Koleksi karya pilihan yang mencerminkan emosi, detail, dan estetika visual kami.</p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter Kategori Portfolio">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="Portrait">Portrait</button>
+          <button class="filter-btn" data-filter="Wedding">Wedding</button>
+          <button class="filter-btn" data-filter="Event">Event</button>
+          <button class="filter-btn" data-filter="Nature">Nature</button>
+          <button class="filter-btn" data-filter="Lifestyle">Lifestyle</button>
+          <button class="filter-btn" data-filter="Product">Product</button>
+          <button class="filter-btn" data-filter="Others">Others</button>
+        </div>
+
+        <!-- Masonry Gallery Grid -->
+        <div class="masonry-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">What We Offer</span>
+          <h2 class="section-title">Photography Services</h2>
+          <p class="section-subtitle">Layanan fotografi profesional yang disesuaikan dengan kebutuhan momen spesial Anda.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal stagger" style="--i:0">
+            <div class="service-img-wrap">
+              <img src="assets/images/IMG_7804.jpg.jpg" alt="Wedding Photography" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <h3>Wedding & Engagement</h3>
+              <p>Dokumentasi hari bahagia Anda secara intim, elegan, dan sinematik dari lamaran, akad, hingga resepsi.</p>
+              <a href="#" class="btn btn-outline btn-sm wa-link" data-wa-admin="1" data-wa-msg="Halo WFH Photography, saya ingin bertanya tentang layanan Wedding & Engagement.">Book via WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal stagger" style="--i:1">
+            <div class="service-img-wrap">
+              <img src="assets/images/IMG_0089 (1).jpg.jpg" alt="Graduation Photography" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <h3>Graduation Photography</h3>
+              <p>Sesi potret wisuda penuh kebanggaan bersama pasangan atau keluarga dengan pencahayaan dan arahan pose natural.</p>
+              <a href="#" class="btn btn-outline btn-sm wa-link" data-wa-admin="1" data-wa-msg="Halo WFH Photography, saya ingin bertanya tentang layanan Graduation Photography.">Book via WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal stagger" style="--i:2">
+            <div class="service-img-wrap">
+              <img src="assets/images/IMG_0116 (1).jpg.jpg" alt="Event Photography" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <h3>Event Photography</h3>
+              <p>Liputan acara keluarga, gathering, maupun seremoni penting dengan hasil tajam dan bercerita.</p>
+              <a href="#" class="btn btn-outline btn-sm wa-link" data-wa-admin="1" data-wa-msg="Halo WFH Photography, saya ingin bertanya tentang layanan Event Photography.">Book via WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal stagger" style="--i:3">
+            <div class="service-img-wrap">
+              <img src="assets/images/IMG_7823.jpg.jpg" alt="Product Photography" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <h3>Product Photography</h3>
+              <p>Visual produk fashion, busana, atau katalog brand Anda dengan nuansa mewah dan profesional.</p>
+              <a href="#" class="btn btn-outline btn-sm wa-link" data-wa-admin="2" data-wa-msg="Halo WFH Photography, saya ingin bertanya tentang layanan Product Photography.">Book via WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal stagger" style="--i:4">
+            <div class="service-img-wrap">
+              <img src="assets/images/IMG_7798.jpg.jpg" alt="Lifestyle Photography" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <h3>Lifestyle Photography</h3>
+              <p>Pemotretan outdoor dan indoor bergaya candid untuk menonjolkan karakter serta cerita keseharian.</p>
+              <a href="#" class="btn btn-outline btn-sm wa-link" data-wa-admin="2" data-wa-msg="Halo WFH Photography, saya ingin bertanya tentang layanan Lifestyle Photography.">Book via WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal stagger" style="--i:5">
+            <div class="service-img-wrap">
+              <img src="assets/images/IMG_7771.jpg.jpg" alt="Personal Photography Session" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <h3>Personal Photography Session</h3>
+              <p>Sesi foto eksklusif 1-on-1 untuk portofolio pribadi, media sosial, atau kenangan spesial Anda.</p>
+              <a href="#" class="btn btn-outline btn-sm wa-link" data-wa-admin="2" data-wa-msg="Halo WFH Photography, saya ingin bertanya tentang Personal Photography Session.">Book via WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section (3 Kategori: Wedding, Lamaran, Wisuda) -->
+    <section id="pricing" class="section pricing section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">WFH Photography Pricelist</span>
+          <h2 class="section-title">Investment & Packages</h2>
+          <p class="section-subtitle">"Karena Momen Sekali Seumur Hidup, Percayakan pada Ahlinya."</p>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="pricing-tabs reveal" role="tablist" aria-label="Pilih Kategori Paket">
+          <button class="pricing-tab active" data-tab="wedding" role="tab" aria-selected="true">Wedding</button>
+          <button class="pricing-tab" data-tab="lamaran" role="tab" aria-selected="false">Lamaran</button>
+          <button class="pricing-tab" data-tab="graduation" role="tab" aria-selected="false">Wisuda / Graduation</button>
+        </div>
+
+        <!-- Panel 1: Wedding (Foto ke-2) -->
+        <div class="pricing-panel active" id="panel-wedding" role="tabpanel">
+          <div class="pricing-grid pricing-grid-3">
+            <!-- Bronze -->
+            <div class="pricing-card reveal stagger" style="--i:0">
+              <span class="package-tag">WEDDING</span>
+              <h3 class="package-name">Bronze</h3>
+              <p class="package-price">Rp800.000</p>
+              <p class="package-note">Free transport seluruh area Blora</p>
+              <ul class="package-features">
+                <li>1 fotografer</li>
+                <li>Free 50 foto edit</li>
+                <li>Free cetak 40 foto + Album estetik</li>
+                <li>Unlimited foto selama acara berlangsung</li>
+                <li>Free transport di seluruh area Blora</li>
+              </ul>
+              <a href="#" class="btn btn-outline btn-block wa-link" data-wa-admin="1" data-wa-msg="Halo WFH Photography, saya ingin booking WEDDING — BRONZE (Rp800.000).">Book Bronze</a>
+            </div>
+
+            <!-- Silver (Recommended) -->
+            <div class="pricing-card featured reveal stagger" style="--i:1">
+              <span class="featured-badge">Recommended</span>
+              <span class="package-tag">WEDDING</span>
+              <h3 class="package-name">Silver</h3>
+              <p class="package-price">Rp1.400.000</p>
+              <p class="package-note">Fotografer + Videografer</p>
+              <ul class="package-features">
+                <li>1 fotografer + 1 videografer</li>
+                <li>1 video sinematic</li>
+                <li>Free 50 foto edit</li>
+                <li>Free cetak 40 foto + Album estetik</li>
+                <li>Unlimited foto selama acara berlangsung</li>
+                <li>Free transport di seluruh area Blora</li>
+              </ul>
+              <a href="#" class="btn btn-primary btn-block btn-shimmer wa-link" data-wa-admin="1" data-wa-msg="Halo WFH Photography, saya ingin booking WEDDING — SILVER (Rp1.400.000).">Book Silver</a>
+            </div>
+
+            <!-- Gold -->
+            <div class="pricing-card featured-alt reveal stagger" style="--i:2">
+              <span class="featured-badge alt">All In</span>
+              <span class="package-tag">WEDDING</span>
+              <h3 class="package-name">Gold</h3>
+              <p class="package-price">Rp1.800.000</p>
+              <p class="package-note">Tim Lengkap: Foto, Video &amp; WCC</p>
+              <ul class="package-features">
+                <li>1 fotografer + 1 videografer + WCC</li>
+                <li>1 video sinematic</li>
+                <li>Free 50 foto edit</li>
+                <li>Free cetak 40 foto + Album estetik</li>
+                <li>Unlimited foto selama acara berlangsung</li>
+                <li>Free transport di seluruh area Blora</li>
+              </ul>
+              <a href="#" class="btn btn-primary btn-block wa-link" data-wa-admin="2" data-wa-msg="Halo WFH Photography, saya ingin booking WEDDING — GOLD (Rp1.800.000).">Book Gold</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Lamaran (Foto ke-3) -->
+        <div class="pricing-panel" id="panel-lamaran" role="tabpanel">
+          <div class="pricing-grid pricing-grid-4">
+            <!-- Paket 1 -->
+            <div class="pricing-card">
+              <span class="package-tag">PAKET 1</span>
+              <h3 class="package-name">Simple &amp; Elegant</h3>
+              <p class="package-price">Rp500.000</p>
+              <p class="package-note">Free transport seluruh area Blora</p>
+              <ul class="package-features">
+                <li>1 fotografer</li>
+                <li>Free 50 foto edit</li>
+                <li>Free cetak 40 foto + Album estetik</li>
+                <li>Unlimited foto selama acara berlangsung</li>
+                <li>File kirim semua via Drive</li>
+                <li>Free transport di seluruh area Blora</li>
+              </ul>
+              <a href="#" class="btn btn-outline btn-block wa-link" data-wa-admin="1" data-wa-msg="Halo WFH Photography, saya ingin booking LAMARAN — PAKET 1 SIMPLE & ELEGANT (Rp500.000).">Book Paket 1</a>
+            </div>
+
+            <!-- Paket 2 -->
+            <div class="pricing-card featured">
+              <span class="featured-badge">Populer</span>
+              <span class="package-tag">PAKET 2</span>
+              <h3 class="package-name">Premium Moment</h3>
+              <p class="package-price">Rp1.000.000</p>
+              <p class="package-note">Fotografer + Videografer</p>
+              <ul class="package-features">
+                <li>1 fotografer + 1 videografer</li>
+                <li>1 video cinematic</li>
+                <li>Free 60 foto edit</li>
+                <li>Free cetak 40 foto + Album estetik</li>
+                <li>Unlimited foto selama acara berlangsung</li>
+                <li>File mentah kirim via Drive</li>
+                <li>Free transport di seluruh area Blora</li>
+              </ul>
+              <a href="#" class="btn btn-primary btn-block btn-shimmer wa-link" data-wa-admin="1" data-wa-msg="Halo WFH Photography, saya ingin booking LAMARAN — PAKET 2 PREMIUM MOMENT (Rp1.000.000).">Book Paket 2</a>
+            </div>
+
+            <!-- Paket 3 -->
+            <div class="pricing-card">
+              <span class="package-tag">PAKET 3</span>
+              <h3 class="package-name">Royal Package</h3>
+              <p class="package-price">Rp900.000</p>
+              <p class="package-note">Fotografer + WCC</p>
+              <ul class="package-features">
+                <li>1 fotografer + WCC</li>
+                <li>1 video cinematic</li>
+                <li>Free 70 foto edit</li>
+                <li>Free cetak 45 foto + Album estetik</li>
+                <li>Unlimited foto selama acara berlangsung</li>
+                <li>Mentahan file kirim semua</li>
+                <li>Free transport di seluruh area Blora</li>
+              </ul>
+              <a href="#" class="btn btn-outline btn-block wa-link" data-wa-admin="2" data-wa-msg="Halo WFH Photography, saya ingin booking LAMARAN — PAKET 3 ROYAL PACKAGE (Rp900.000).">Book Paket 3</a>
+            </div>
+
+            <!-- Paket 4 -->
+            <div class="pricing-card featured-alt">
+              <span class="featured-badge alt">All In</span>
+              <span class="package-tag">PAKET 4</span>
+              <h3 class="package-name">Premium All In</h3>
+              <p class="package-price">Rp1.600.000</p>
+              <p class="package-note">Tim Lengkap: Foto, Video &amp; WCC</p>
+              <ul class="package-features">
+                <li>1 fotografer + videografer + WCC</li>
+                <li>1 video cinematic</li>
+                <li>Free 70 foto edit</li>
+                <li>Free cetak 45 foto + Album estetik</li>
+                <li>Unlimited foto selama acara berlangsung</li>
+                <li>Mentahan file kirim semua</li>
+                <li>Free transport di seluruh area Blora</li>
+              </ul>
+              <a href="#" class="btn btn-primary btn-block wa-link" data-wa-admin="2" data-wa-msg="Halo WFH Photography, saya ingin booking LAMARAN — PAKET 4 PREMIUM ALL IN (Rp1.600.000).">Book Paket 4</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: Wisuda / Graduation (Foto ke-1) -->
+        <div class="pricing-panel" id="panel-graduation" role="tabpanel">
+          <div class="pricing-grid pricing-grid-4">
+            <!-- Grad Paket 1 -->
+            <div class="pricing-card">
+              <span class="package-tag">WISUDA</span>
+              <h3 class="package-name">Paket 1</h3>
+              <p class="package-price">Rp300.000</p>
+              <p class="package-note">Sesi 60 Menit</p>
+              <ul class="package-features">
+                <li>1 mahasiswa</li>
+                <li>60 menit sesi foto</li>
+                <li>Photo with partner/family</li>
+                <li>Unlimited file (mentah)</li>
+                <li>30 file edit</li>
+                <li>All file Google Drive</li>
+              </ul>
+              <a href="#" class="btn btn-outline btn-block wa-link" data-wa-admin="1" data-wa-msg="Halo WFH Photography, saya ingin booking WISUDA PAKET 1 (Rp300.000).">Book Paket 1</a>
+            </div>
+
+            <!-- Grad Paket 2 -->
+            <div class="pricing-card">
+              <span class="package-tag">WISUDA</span>
+              <h3 class="package-name">Paket 2</h3>
+              <p class="package-price">Rp350.000</p>
+              <p class="package-note">Sesi 90 Menit</p>
+              <ul class="package-features">
+                <li>1 mahasiswa</li>
+                <li>90 menit sesi foto</li>
+                <li>Photo with partner/family</li>
+                <li>Unlimited file (mentah)</li>
+                <li>50 file edit</li>
+                <li>All file Google Drive</li>
+              </ul>
+              <a href="#" class="btn btn-outline btn-block wa-link" data-wa-admin="1" data-wa-msg="Halo WFH Photography, saya ingin booking WISUDA PAKET 2 (Rp350.000).">Book Paket 2</a>
+            </div>
+
+            <!-- Grad Paket 3 -->
+            <div class="pricing-card featured">
+              <span class="featured-badge">Populer</span>
+              <span class="package-tag">WISUDA</span>
+              <h3 class="package-name">Paket 3</h3>
+              <p class="package-price">Rp450.000</p>
+              <p class="package-note">Sesi 120 Menit + Cinematic</p>
+              <ul class="package-features">
+                <li>1 mahasiswa</li>
+                <li>120 menit sesi foto</li>
+                <li>Photo with partner/family</li>
+                <li>Unlimited file (mentah)</li>
+                <li>60 file edit</li>
+                <li>All file Google Drive</li>
+                <li>Free video cinematic WCC</li>
+              </ul>
+              <a href="#" class="btn btn-primary btn-block btn-shimmer wa-link" data-wa-admin="2" data-wa-msg="Halo WFH Photography, saya ingin booking WISUDA PAKET 3 (Rp450.000).">Book Paket 3</a>
+            </div>
+
+            <!-- Grad Paket 4 -->
+            <div class="pricing-card featured-alt">
+              <span class="featured-badge alt">Terlengkap</span>
+              <span class="package-tag">WISUDA</span>
+              <h3 class="package-name">Paket 4</h3>
+              <p class="package-price">Rp550.000</p>
+              <p class="package-note">Sesi 120 Menit + 2 Konten</p>
+              <ul class="package-features">
+                <li>1 mahasiswa</li>
+                <li>120 menit sesi foto</li>
+                <li>Photo with partner/family</li>
+                <li>Unlimited file (mentah)</li>
+                <li>70 file edit</li>
+                <li>All file Google Drive</li>
+                <li>Free 2 konten + video sinematic WCC</li>
+              </ul>
+              <a href="#" class="btn btn-primary btn-block wa-link" data-wa-admin="2" data-wa-msg="Halo WFH Photography, saya ingin booking WISUDA PAKET 4 (Rp550.000).">Book Paket 4</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram Preview Section -->
+    <section class="section instagram">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="ig-badge">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span data-config="instagramHandle">@wfh.fotography</span>
+          </div>
+          <h2 class="section-title">Follow Our Visual Journal</h2>
+          <p class="section-subtitle">Pratinjau galeri pilihan. Klik tombol di bawah untuk mengunjungi profil Instagram resmi kami.</p>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline ig-link">Follow on Instagram</a>
+        </div>
+
+        <div class="ig-grid reveal">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="ig-item ig-link"><img src="assets/images/IMG_7808.jpg.jpg" alt="Instagram Preview 1" loading="lazy" /></a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="ig-item ig-link"><img src="assets/images/IMG_0056 (1).jpg.jpg" alt="Instagram Preview 2" loading="lazy" /></a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="ig-item ig-link"><img src="assets/images/IMG_7771.jpg.jpg" alt="Instagram Preview 3" loading="lazy" /></a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="ig-item ig-link"><img src="assets/images/IMG_0087.jpg.jpg" alt="Instagram Preview 4" loading="lazy" /></a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="ig-item ig-link"><img src="assets/images/IMG_7823.jpg.jpg" alt="Instagram Preview 5" loading="lazy" /></a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="ig-item ig-link"><img src="assets/images/IMG_0116 (1).jpg.jpg" alt="Instagram Preview 6" loading="lazy" /></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Quick Booking Section -->
+    <section id="contact" class="section contact section-alt">
+      <div class="container contact-grid">
+        <!-- Quick Booking Form (Auto-Send WhatsApp + Auto-Save Calendar .ics / Google Calendar) -->
+        <div class="booking-form-wrap reveal reveal-left">
+          <span class="section-eyebrow">Quick Booking</span>
+          <h2 class="section-title">Pesan Jadwal Cepat</h2>
+          <p class="section-text">
+            Isi detail acara Anda di bawah ini—pesan otomatis terkirim ke WhatsApp Admin dan jadwal bisa langsung disimpan ke <strong>Kalender HP (.ics / Google Calendar)</strong>.
+          </p>
+
+          <form id="bookingForm" class="booking-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientName">Nama Lengkap *</label>
+                <input type="text" id="clientName" name="clientName" placeholder="Contoh: Rina &amp; Dimas" required />
+              </div>
+              <div class="form-group">
+                <label for="eventDate">Tanggal Acara *</label>
+                <input type="date" id="eventDate" name="eventDate" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="eventLocation">Lokasi Acara *</label>
+                <input type="text" id="eventLocation" name="eventLocation" placeholder="Contoh: Kec. Cepu / Blora Kota" required />
+              </div>
+              <div class="form-group">
+                <label for="selectedPackage">Pilih Paket *</label>
+                <select id="selectedPackage" name="selectedPackage" required>
+                  <option value="" disabled selected>-- Pilih Paket --</option>
+                  <optgroup label="Wedding">
+                    <option value="Wedding - BRONZE (Rp800.000)">Wedding Bronze (Rp800.000)</option>
+                    <option value="Wedding - SILVER (Rp1.400.000)">Wedding Silver (Rp1.400.000)</option>
+                    <option value="Wedding - GOLD (Rp1.800.000)">Wedding Gold (Rp1.800.000)</option>
+                  </optgroup>
+                  <optgroup label="Lamaran">
+                    <option value="Lamaran - PAKET 1: Simple & Elegant (Rp500.000)">Lamaran Paket 1 — Simple &amp; Elegant (Rp500.000)</option>
+                    <option value="Lamaran - PAKET 2: Premium Moment (Rp1.000.000)">Lamaran Paket 2 — Premium Moment (Rp1.000.000)</option>
+                    <option value="Lamaran - PAKET 3: Royal Package (Rp900.000)">Lamaran Paket 3 — Royal Package (Rp900.000)</option>
+                    <option value="Lamaran - PAKET 4: Premium All In (Rp1.600.000)">Lamaran Paket 4 — Premium All In (Rp1.600.000)</option>
+                  </optgroup>
+                  <optgroup label="Wisuda / Graduation">
+                    <option value="Wisuda - PAKET 1 (Rp300.000)">Wisuda Paket 1 (Rp300.000)</option>
+                    <option value="Wisuda - PAKET 2 (Rp350.000)">Wisuda Paket 2 (Rp350.000)</option>
+                    <option value="Wisuda - PAKET 3 (Rp450.000)">Wisuda Paket 3 (Rp450.000)</option>
+                    <option value="Wisuda - PAKET 4 (Rp550.000)">Wisuda Paket 4 (Rp550.000)</option>
+                  </optgroup>
+                  <optgroup label="Lainnya">
+                    <option value="Layanan Lainnya (Event / Product / Lifestyle / Personal)">Konsultasi Layanan Lainnya</option>
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="adminChoice">Pilih Admin Tujuan</label>
+              <select id="adminChoice" name="adminChoice">
+                <option value="1">Admin 1 (0889-0285-8707)</option>
+                <option value="2">Admin 2 (0889-8012-5018)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="clientNotes">Catatan Tambahan (Opsional)</label>
+              <textarea id="clientNotes" name="clientNotes" rows="3" placeholder="Misal: request konsep, jam acara, atau pertanyaan lainnya..."></textarea>
+            </div>
+
+            <label class="checkbox-label">
+              <input type="checkbox" id="autoCalendar" checked />
+              <span>Otomatis unduh pengingat <strong>Kalender HP (.ics)</strong> saat kirim booking</span>
+            </label>
+
+            <p class="form-feedback" id="formFeedback" role="alert"></p>
+
+            <button type="submit" class="btn btn-primary btn-block btn-shimmer">
+              Kirim Booking via WhatsApp
+            </button>
+
+            <div class="calendar-actions" id="calendarActions" style="display:none;">
+              <a href="#" id="googleCalLink" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block">
+                + Simpan ke Google Calendar
+              </a>
+            </div>
+          </form>
+        </div>
+
+        <!-- Direct Contact Cards -->
+        <div class="contact-details reveal reveal-right">
+          <div class="contact-card">
+            <span class="contact-label">WhatsApp Admin 1</span>
+            <a href="#" class="contact-value wa-link" data-wa-admin="1" data-config="waAdmin1Display">0889-0285-8707</a>
+          </div>
+          <div class="contact-card">
+            <span class="contact-label">WhatsApp Admin 2</span>
+            <a href="#" class="contact-value wa-link" data-wa-admin="2" data-config="waAdmin2Display">0889-8012-5018</a>
+          </div>
+          <div class="contact-card">
+            <span class="contact-label">Instagram</span>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="contact-value ig-link" data-config="instagramHandle">@wfh.fotography</a>
+          </div>
+          <div class="contact-card">
+            <span class="contact-label">Email</span>
+            <a href="mailto:widifuath@gmail.com" class="contact-value" data-config="email">widifuath@gmail.com</a>
+          </div>
+          <div class="contact-card">
+            <span class="contact-label">Location</span>
+            <p class="contact-value" data-config="location">Blora &amp; Sekitarnya, Jawa Tengah</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <h3 data-config="brandName">WFH PHOTOGRAPHY</h3>
+        <p>Karena Momen Sekali Seumur Hidup, Percayakan pada Ahlinya.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="ig-link">Instagram</a>
+        <a href="mailto:widifuath@gmail.com">Email</a>
+        <a href="#" class="wa-link" data-wa-admin="1">WA Admin 1</a>
+        <a href="#" class="wa-link" data-wa-admin="2">WA Admin 2</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="currentYear"></span> <span data-config="brandName">WFH Photography</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="#" class="floating-wa wa-link" data-wa-admin="1" aria-label="Chat via WhatsApp">
+    <span class="wa-pulse" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.58.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.71.81 2 .95.29.15.49.22.56.34.07.12.07.72-.17 1.4z"/>
+    </svg>
+  </a>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Tampilan Foto">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Foto Sebelumnya">&#10094;</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Foto Berikutnya">&#10095;</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
